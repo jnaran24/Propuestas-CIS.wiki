@@ -22,7 +22,7 @@ Es una herramienta que sirve como extensión en el IDE, es de pago unico.
 
 ## PROPUESTA 2
 
-* Objetivo: Usar una herramienta automatizada n8n para generar recordatorios a todos los miembros del equipo de eventos importantes que deben ser atendidos antes de una fecha especifica.  
+* Objetivo: Usar una herramienta automatizada como n8n para generar recordatorios a todos los miembros del equipo de eventos importantes que deben ser atendidos antes de una fecha especifica.  
 
 * Alcance:  
 1. Recordatorio automático con anticipación al responsable de un dojo, laboratorio, agora, presentación de vicepresidencia, etc. Según una lista asignada  
