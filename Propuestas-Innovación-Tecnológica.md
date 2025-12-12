@@ -19,3 +19,23 @@ Es una herramienta que sirve como extensión en el IDE, es de pago unico.
 <img width="440" height="800" alt="image" src="https://github.com/user-attachments/assets/3d30fdc6-005a-4ba1-98c0-a2fd775c9438" />  
 <img width="555" height="1355" alt="image" src="https://github.com/user-attachments/assets/c7814ca6-5f54-4dce-837c-83ed25fa6264" />
 
+
+## PROPUESTA 2
+
+* Objetivo: Usar una herramienta automatizada n8n para generar recordatorios a todos los miembros del equipo de eventos importantes que deben ser atendidos antes de una fecha especifica.  
+
+* Alcance:  
+1. Recordatorio automático con anticipación al responsable de un dojo, laboratorio, agora, presentación de vicepresidencia, etc. Según una lista asignada  
+2. Recordatorio automático cada fin de mes para el llenado del CIP
+3. Al final de cada sprint, Recordatorio para llenar planilla v2 de productividad CIS
+4. Recordatorio automático cada fin de mes para promover el uso de puntos de esencia
+
+* Beneficios cuantificables: Mejora de un 30 a un 50% en la calidad en entrega de resultados ya que se tiene notificación anticipada de las tareas, lo que conlleva a mejor preparación. 90% de probabilidad de evitar falta de datos en los reportes.
+ 
+## Notas: 
+
+Esto implica tener un server dedicado al funcionamiento 24/7 de este flujo con este herramienta (pero hay opciones muy baratas y vale la pena por todo lo que hace).  
+
+<img width="772" height="1355" alt="image" src="https://github.com/user-attachments/assets/9ea890b0-88b4-48ad-9fed-ebf2f033a9df" />  
+<img width="736" height="1355" alt="image" src="https://github.com/user-attachments/assets/9af3ec4f-880b-4b14-905c-50305e5c3621" />
+
