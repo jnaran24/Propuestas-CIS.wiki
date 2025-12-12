@@ -1,4 +1,7 @@
-## PROPUESTA 1
+## PROPUESTA 1  
+
+<img width="350" height="300" alt="image" src="https://github.com/user-attachments/assets/059ab964-1aec-4d55-be99-44e2beddfb66" />
+<img width="350" height="300" alt="image" src="https://github.com/user-attachments/assets/1ccdaa95-eed8-4084-9b34-5a5fc1f7f64e" />
 
 * **Objetivo:** Utilizar Wallaby como herramienta que ayuda a ejecución de pruebas unitarias y ejecución de código por consola en tiempo real en el IDE con ayudas visuales y respuestas esperadas por la implementación.  
 
@@ -16,11 +19,15 @@ Ahorro de tiempo en pruebas: Reduce en 100% el tiempo dedicado a ejecutar prueba
 
 Es una herramienta que sirve como extensión en el IDE, es de pago unico.  
 
-<img width="440" height="800" alt="image" src="https://github.com/user-attachments/assets/3d30fdc6-005a-4ba1-98c0-a2fd775c9438" />  
+<img width="440" height="800" alt="image" src="https://github.com/user-attachments/assets/3d30fdc6-005a-4ba1-98c0-a2fd775c9438" />.  
+
 <img width="555" height="1355" alt="image" src="https://github.com/user-attachments/assets/c7814ca6-5f54-4dce-837c-83ed25fa6264" />
 
 
 ## PROPUESTA 2
+
+<img width="798" height="200" alt="image" src="https://github.com/user-attachments/assets/aeb86541-a712-47a8-90eb-4a5063a7dbfb" />
+
 
 * Objetivo: Usar una herramienta automatizada como n8n para generar recordatorios a todos los miembros del equipo de eventos importantes que deben ser atendidos antes de una fecha especifica.  
 
